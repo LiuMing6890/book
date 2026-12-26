@@ -25,7 +25,7 @@ window.BOOK_DATA = {
       category: 'vcs',
       tags: ['Git', '版本控制', '开源', '实战'],
       summary: '全面介绍 Git 的版本控制理念、命令行操作、分支工作流、服务器搭建与内部原理，是学习与查阅 Git 的经典手册。点击即可开始在线阅读完整中文版。',
-      readUrl: 'Pro-Git/'
+      readUrl: '../Pro-Git/'
     }
   ]
 };
